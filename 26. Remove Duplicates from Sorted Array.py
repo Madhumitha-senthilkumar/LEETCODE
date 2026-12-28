@@ -49,4 +49,13 @@ class Solution:
         for i in range(len(unique)):
             nums[i] = unique[i]
         return len(unique)
- 
+
+# class Solution:
+#     def removeDuplicates(self, nums: list[int]) -> int:
+#         k = 1
+#         for i in range(1,len(nums)):
+#             if nums[i] != nums[i-1]:
+#                 nums[k] = nums[i]
+#                 k += 1
+
+#         return k        
